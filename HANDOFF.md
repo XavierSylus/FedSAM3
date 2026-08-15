@@ -82,6 +82,8 @@ python scripts/server_run_2x2_matrix.py --manifest configs/fedsam3_experiment_ma
 - `metrics_match` 为 `true`。
 - `completed_rounds`、`validation_records`、`round_metrics_csv_rows` 均为 60。
 
+正式验证返回 `PASS` 前会自动把 `formal_verification.json`、`final_metrics.csv` 和 `round_metrics.csv` 写入对应服务器单元目录，但不会自动下载到本地。若补充验证发生在旧压缩包生成之后，必须重新生成一个不覆盖旧包的新归档，才能把补充证据带回本地。
+
 ### 2.4 归档位置确认
 
 seed3408 的服务器归档实际位于：
@@ -147,9 +149,14 @@ else
     "$SOURCE_ROOT/$CELL" \
     "$SOURCE_ROOT/_supervisor_logs/$CELL"
   then
-    cd "$ARCHIVE_DIR"
-    sha256sum "$ARCHIVE_NAME" | tee "$ARCHIVE_NAME.sha256"
-    ls -lh "$ARCHIVE_NAME" "$ARCHIVE_NAME.sha256"
+    if tar -tzf "$ARCHIVE_DIR/$ARCHIVE_NAME" > /dev/null
+    then
+      cd "$ARCHIVE_DIR"
+      sha256sum "$ARCHIVE_NAME" | tee "$ARCHIVE_NAME.sha256"
+      ls -lh "$ARCHIVE_NAME" "$ARCHIVE_NAME.sha256"
+    else
+      echo "归档完整性检查失败；未生成校验文件。"
+    fi
   else
     echo "压缩失败，请检查磁盘空间；未生成校验文件。"
   fi
@@ -165,7 +172,7 @@ fi
 /root/autodl-tmp/fedsam3_seed3409_r_fedprox_full_v1.tar.gz
 ```
 
-每个归档旁边应有同名 `.sha256` 文件。
+每个归档必须先通过 `tar -tzf` 完整性检查，随后在旁边生成同名 `.sha256` 文件。
 
 ### 4.2 下载与本地校验
 
