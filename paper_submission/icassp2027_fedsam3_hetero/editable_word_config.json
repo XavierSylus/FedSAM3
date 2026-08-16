@@ -1,0 +1,16 @@
+{
+  "source_tex": "paper_submission/icassp2027_fedsam3_hetero/manuscript.tex",
+  "source_bib": "paper_submission/icassp2027_fedsam3_hetero/references.bib",
+  "framework_image": "paper_submission/icassp2027_fedsam3_hetero/figures/framework.png",
+  "output_docx": "paper_submission/icassp2027_fedsam3_hetero/FedSAM3_Hetero_ICASSP2027_editable.docx",
+  "page_size": "letter",
+  "margins_inches": {
+    "top": 0.58,
+    "right": 0.65,
+    "bottom": 0.58,
+    "left": 0.65
+  },
+  "body_font": "Times New Roman",
+  "body_size_pt": 9,
+  "column_gap_inches": 0.22
+}
