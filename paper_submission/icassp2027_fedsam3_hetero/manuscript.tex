@@ -1,27 +1,28 @@
-% ICASSP 2027 submission source. Replace all bracketed author metadata before submission.
+% ICASSP 2027 submission source. Replace all placeholder author metadata before submission.
 \documentclass{article}
 \usepackage{spconf,amsmath,graphicx,hyperref}
+\usepackage{newtxtext,newtxmath}
 
 \graphicspath{{figures/}}
 \def\C{{\cal C}}
 \def\N{{\cal N}}
 
 \title{FedSAM3-Hetero: An Experimental Framework for Missing-Modality Heterogeneous Federated Brain Tumor Segmentation}
-\name{[Author Name(s)]}
-\address{[Department and Institution]\\
-[City, Country]\\
-[email@example.com]}
+\name{Author Name(s)}
+\address{Department and Institution\\
+City, Country\\
+email@example.com}
 
 \begin{document}
 \ninept
 \maketitle
 
 \begin{abstract}
-Federated brain tumor segmentation must accommodate institutions with unequal imaging modalities, annotations, and local objectives. Existing aggregation often assumes a common update space and can directly mix updates whose parameter responsibilities differ. We present FedSAM3-Hetero, an experimental framework for missing-modality heterogeneous collaboration. The framework partitions parameters by semantic responsibility and applies server-side restricted routing: a client contributes only to groups that its supervision can reliably update. A server-maintained image/text representation path provides an auxiliary cross-round semantic reference. On a BraTS-style MRI task, multimodal participation improves the image-only FedAvg baseline in Dice and HD95. With the same client composition, restricted routing leaves Dice essentially unchanged while providing small, directionally consistent boundary-quality and training-stability benefits. An external FedProx setting obtains stronger endpoint metrics but changes the local objective, so it is not a same-loss ablation. The framework therefore supports analysis of parameter-mixing boundaries rather than claiming universal superiority over robust federated optimizers.
+Federated brain tumor segmentation must accommodate institutions with unequal imaging modalities, annotations, and local objectives. Existing aggregation often assumes a common update space and can directly mix updates whose parameter responsibilities differ. We present FedSAM3-Hetero, an experimental framework for missing-modality heterogeneous collaboration. The framework partitions parameters by semantic responsibility and applies server-side restricted routing: a client contributes only to groups that its supervision can reliably update. A server image/text representation path provides an auxiliary cross-round semantic reference. On a BraTS-style MRI task, multimodal participation improves the image-only FedAvg baseline in Dice and HD95. With the same client composition, restricted routing leaves Dice essentially unchanged while providing small, directionally consistent boundary-quality and training-stability benefits. An external FedProx setting obtains stronger endpoint metrics but changes the local objective, so it is not a same-loss ablation. The framework therefore supports analysis of parameter-mixing boundaries rather than claiming universal superiority over robust federated optimizers.
 \end{abstract}
 
 \begin{keywords}
-Federated learning, medical image segmentation, missing modality, heterogeneous clients, parameter-level aggregation, SAM3
+Federated learning, medical image segmentation, missing modality, heterogeneous clients, parameter routing, SAM3
 \end{keywords}
 
 \section{Introduction}
@@ -45,10 +46,12 @@ Missing-modality collaboration is more specific than conventional statistical he
 \subsection{Problem formulation}
 Let $\C=\{c_1,c_2,\ldots,c_N\}$ be the client set. The quantitative protocols contain image-only and multimodal clients, denoted by
 \begin{equation}
-\C_{\mathrm{img}}=\{c_i\in\C\mid m_i=\mathrm{img}\},\quad
-\C_{\mathrm{mm}}=\{c_i\in\C\mid m_i=\mathrm{mm}\},\quad
-\C_{\mathrm{img}}\cup\C_{\mathrm{mm}}\subseteq\C,\quad
-\C_{\mathrm{img}}\cap\C_{\mathrm{mm}}=\varnothing.
+\begin{aligned}
+\C_{\mathrm{img}}&=\{c_i\in\C\mid m_i=\mathrm{img}\},\\
+\C_{\mathrm{mm}}&=\{c_i\in\C\mid m_i=\mathrm{mm}\},\\
+\C_{\mathrm{img}}\cup\C_{\mathrm{mm}}&\subseteq\C,\\
+\C_{\mathrm{img}}\cap\C_{\mathrm{mm}}&=\emptyset.
+\end{aligned}
 \label{eq:clients}
 \end{equation}
 At communication round $t$, the global parameters are partitioned as
@@ -91,12 +94,12 @@ r_{\mathrm{txt}}^{t+1}&=\N\!\left(\mu r_{\mathrm{txt}}^t+(1-\mu)\bar r_{\mathrm{
 \end{align}
 These vectors do not decide routing; they are evaluated separately as an auxiliary component. Figure~\ref{fig:framework} summarizes the data and parameter flow before the experimental evidence below.
 
-\begin{figure*}[t]
+\begin{figure}[t]
   \centering
-  \includegraphics[width=0.96\textwidth]{framework}
-  \caption{FedSAM3-Hetero overview. Groups A and B use FedAvg; Group C applies restricted routing. The text-only branch is extensible but inactive in the quantitative protocols. Server-maintained representations are auxiliary states and do not enter the routing decision.}
+  \includegraphics[width=\linewidth]{framework}
+  \caption{FedSAM3-Hetero overview. Restricted routing is active only in Group C; server representations are auxiliary and do not determine routing.}
   \label{fig:framework}
-\end{figure*}
+\end{figure}
 
 \section{Experiments}
 \subsection{Protocol}
@@ -106,16 +109,16 @@ Group A is image-only FedAvg. Group B adds multimodal clients and still uses dir
 
 \begin{table*}[t]
 \centering
-\caption{Main results across three seeds. Higher Dice and lower HD95 are better. Group D is an external baseline with a different local objective.}
+\caption{Main results across three seeds. Setup abbreviates image-only as img and multimodal as mm. Higher Dice and lower HD95 are better. Group D has a different local objective.}
 \label{tab:main}
-\begin{tabular}{l l l c c c c}
+\begin{tabular}{l l c c c c}
 \hline
-Group & Clients & Aggregation & Best Dice & Final Dice & Final HD95 (mm) & Conflict angle (deg)\\
+Group & Setup & Best Dice & Final Dice & Final HD95 (mm) & Conflict angle (deg)\\
 \hline
-A & image-only & FedAvg & $0.8464\pm0.0090$ & $0.8328\pm0.0147$ & $12.013\pm0.663$ & --\\
-B & image-only + multimodal & FedAvg & $0.8687\pm0.0133$ & $0.8649\pm0.0153$ & $10.416\pm0.956$ & $83.855\pm2.157$\\
-C & image-only + multimodal & FedAvg + routing & $0.8689\pm0.0139$ & $0.8649\pm0.0158$ & $10.288\pm1.138$ & $83.778\pm2.714$\\
-D & image-only + multimodal & FedAvg + FedProx & $0.8907\pm0.0032$ & $0.8843\pm0.0087$ & $9.128\pm1.092$ & --\\
+A & img, FedAvg & $0.8464\pm0.0090$ & $0.8328\pm0.0147$ & $12.013\pm0.663$ & --\\
+B & img+mm, FedAvg & $0.8687\pm0.0133$ & $0.8649\pm0.0153$ & $10.416\pm0.956$ & $83.855\pm2.157$\\
+C & img+mm, routing & $0.8689\pm0.0139$ & $0.8649\pm0.0158$ & $10.288\pm1.138$ & $83.778\pm2.714$\\
+D & img+mm, FedProx & $0.8907\pm0.0032$ & $0.8843\pm0.0087$ & $9.128\pm1.092$ & --\\
 \hline
 \end{tabular}
 \end{table*}
@@ -123,37 +126,25 @@ D & image-only + multimodal & FedAvg + FedProx & $0.8907\pm0.0032$ & $0.8843\pm0
 \subsection{Results and mechanism analysis}
 Table~\ref{tab:main} shows that adding multimodal clients improves Groups B and C over the image-only baseline A in Best Dice, Final Dice, and Final HD95. With the same client composition, C retains the Dice of B while lowering Final HD95 by 0.128 mm. The mean conflict angles remain below $90^{\circ}$ in both heterogeneous protocols.
 
-Figure~\ref{fig:dynamics} shows the round-wise evidence. It supports restricted routing as a stabilization mechanism rather than a strong optimization intervention: B and C remain below $90^{\circ}$ for most rounds, and C has smoother HD95 behavior. Figure~\ref{fig:qualitative} gives case-level context. Cases 0043 and 0044 favor C, Case 0046 is marginal, and Case 0049 favors B; the visual evidence is therefore sample dependent.
-
-\begin{figure}[t]
-  \centering
-  \includegraphics[width=\linewidth]{training_dynamics}
-  \caption{Training dynamics of Groups A, B, and C. Solid curves are seed means and shaded regions are $\pm1$ standard deviation.}
-  \label{fig:dynamics}
-\end{figure}
-
-\begin{figure*}[t]
-  \centering
-  \includegraphics[width=0.96\textwidth]{qualitative_comparison}
-  \caption{Qualitative comparison. A is image-only FedAvg, B is direct heterogeneous FedAvg, and C is heterogeneous FedAvg with restricted routing.}
-  \label{fig:qualitative}
-\end{figure*}
+Round-wise records support restricted routing as a stabilization mechanism rather than a strong optimization intervention: B and C remain below $90^{\circ}$ for most rounds, while C has smoother HD95 behavior. The case-level comparison is sample dependent: Cases 0043 and 0044 favor C, Case 0046 is marginal, and Case 0049 favors B.
 
 \begin{table*}[t]
 \centering
-\caption{Component analysis and a fixed-30-round ablation. The global representation update does not provide a stable separable gain; increasing $\lambda_{\mathrm{cream}}$ is not monotonic.}
+\caption{Component analysis and fixed-30-round ablation. The representation path has no stable separable gain; increasing $\lambda_{\mathrm{cream}}$ is not monotonic.}
 \label{tab:component}
 \begin{tabular}{l c c c c c}
 \hline
-Setting & Routing & Global rep. update & Final Dice & Final HD95 (mm) & Conflict angle (deg)\\
+\multicolumn{6}{l}{Component analysis}\\
+Setting & Routing & Rep. update & Best Dice & Final Dice & HD95 (mm)\\
 \hline
-Full C & yes & yes & $0.8649\pm0.0158$ & $10.288\pm1.138$ & $83.778\pm2.714$\\
-C without global rep. update & yes & no & $0.8661\pm0.0071$ & $10.162\pm0.709$ & --\\
+Full C & yes & yes & $0.8689\pm0.0139$ & $0.8649\pm0.0158$ & $10.288\pm1.138$\\
+C without rep. update & yes & no & $0.8704\pm0.0140$ & $0.8661\pm0.0071$ & $10.162\pm0.709$\\
 \hline
-$\lambda_{\mathrm{cream}}$ at 30 rounds & \multicolumn{2}{c}{Final Dice} & \multicolumn{1}{c}{Final HD95 (mm)} & \multicolumn{2}{c}{Conflict angle (deg)}\\
-0.02 & \multicolumn{2}{c}{0.830277} & \multicolumn{1}{c}{12.025466} & \multicolumn{2}{c}{77.150981}\\
-0.10 & \multicolumn{2}{c}{0.828993} & \multicolumn{1}{c}{12.141644} & \multicolumn{2}{c}{79.367924}\\
-0.20 & \multicolumn{2}{c}{0.830787} & \multicolumn{1}{c}{12.190318} & \multicolumn{2}{c}{80.383547}\\
+\multicolumn{6}{l}{Distillation-weight ablation in Group C at 30 rounds}\\
+$\lambda_{\mathrm{cream}}$ & Rounds & \multicolumn{2}{c}{Final Dice} & HD95 (mm) & Conflict angle (deg)\\
+0.02 & 30 & \multicolumn{2}{c}{0.830277} & 12.025466 & 77.150981\\
+0.10 & 30 & \multicolumn{2}{c}{0.828993} & 12.141644 & 79.367924\\
+0.20 & 30 & \multicolumn{2}{c}{0.830787} & 12.190318 & 80.383547\\
 \hline
 \end{tabular}
 \end{table*}
@@ -165,7 +156,6 @@ FedSAM3-Hetero makes missing-modality heterogeneous FL explicit at the parameter
 
 % Before submission, add the required author-approved funding, ethics, and AI-use disclosure.
 % ICASSP 2027 permits those declarations only on the optional fifth page.
-\vfill\pagebreak
 \bibliographystyle{IEEEbib}
 \bibliography{references}
 \end{document}
