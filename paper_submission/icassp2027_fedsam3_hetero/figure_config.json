@@ -1,0 +1,27 @@
+{
+  "source_document": "C:/Users/73648/Desktop/FEDSAM~1/FEDSAM~1.DOC",
+  "output_dir": "paper_submission/icassp2027_fedsam3_hetero/figures",
+  "manifest_path": "paper_submission/icassp2027_fedsam3_hetero/figure_manifest.json",
+  "raster_pdf_dpi": 300,
+  "figures": [
+    {
+      "stem": "framework",
+      "caption_role": "FedSAM3-Hetero framework overview",
+      "document_media": "word/media/image1.png",
+      "svg_mode": "pure_vector_copy",
+      "vector_source": "figures/fedsam3_hetero_method_figure.svg"
+    },
+    {
+      "stem": "training_dynamics",
+      "caption_role": "A/B/C training dynamics",
+      "document_media": "word/media/image3.png",
+      "svg_mode": "bitmap_container"
+    },
+    {
+      "stem": "qualitative_comparison",
+      "caption_role": "A/B/C qualitative segmentation comparison",
+      "document_media": "word/media/image4.png",
+      "svg_mode": "bitmap_container"
+    }
+  ]
+}

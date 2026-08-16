@@ -1,0 +1,11 @@
+{
+  "status": "pending_generation",
+  "source_document": "C:/Users/73648/Desktop/FEDSAM~1/FEDSAM~1.DOC",
+  "macro_execution": "not performed; the build script reads only ZIP media parts",
+  "figure_policy": "Each retained figure must have PNG, SVG, and PDF outputs. SVG assets are explicitly classified as pure-vector or bitmap-container.",
+  "expected_figures": [
+    "framework",
+    "training_dynamics",
+    "qualitative_comparison"
+  ]
+}
