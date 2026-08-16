@@ -1,11 +1,66 @@
 {
-  "status": "pending_generation",
-  "source_document": "C:/Users/73648/Desktop/FEDSAM~1/FEDSAM~1.DOC",
-  "macro_execution": "not performed; the build script reads only ZIP media parts",
-  "figure_policy": "Each retained figure must have PNG, SVG, and PDF outputs. SVG assets are explicitly classified as pure-vector or bitmap-container.",
-  "expected_figures": [
-    "framework",
-    "training_dynamics",
-    "qualitative_comparison"
+  "status": "generated",
+  "source_document": "C:\\Users\\73648\\Desktop\\FEDSAM~1\\FEDSAM~1.DOC",
+  "source_document_sha256": "b1ea409b40a09f3d695c7a7fdcc403a066a0c8da9a65440a32e5882bbd3517b5",
+  "macro_execution": "not performed; ZIP media parts were read statically",
+  "raster_pdf_dpi": 300,
+  "figures": [
+    {
+      "stem": "framework",
+      "caption_role": "FedSAM3-Hetero framework overview",
+      "source_document_media": "word/media/image1.png",
+      "png": {
+        "path": "H:\\FedSAM3-Cream\\paper_submission\\icassp2027_fedsam3_hetero\\figures\\framework.png",
+        "sha256": "fda43ac018e826f6071fb1a484194e79d028fe896774872f89ba7861cf73bac4"
+      },
+      "svg": {
+        "path": "H:\\FedSAM3-Cream\\paper_submission\\icassp2027_fedsam3_hetero\\figures\\framework.svg",
+        "sha256": "053afc33692f1d4763a983bb319dd261ae6f47331338ac76808fda08623dbce1",
+        "kind": "pure-vector",
+        "source": "H:\\FedSAM3-Cream\\figures\\fedsam3_hetero_method_figure.svg"
+      },
+      "pdf": {
+        "path": "H:\\FedSAM3-Cream\\paper_submission\\icassp2027_fedsam3_hetero\\figures\\framework.pdf",
+        "sha256": "c2261726640733860ae35428798868ba17ad20ce2a6763747e89ffbf28a7c2e8"
+      }
+    },
+    {
+      "stem": "training_dynamics",
+      "caption_role": "A/B/C training dynamics",
+      "source_document_media": "word/media/image3.png",
+      "png": {
+        "path": "H:\\FedSAM3-Cream\\paper_submission\\icassp2027_fedsam3_hetero\\figures\\training_dynamics.png",
+        "sha256": "67b682bcef423913a0a8546e2da679cf589a60518f918330bffc5104905d0323"
+      },
+      "svg": {
+        "path": "H:\\FedSAM3-Cream\\paper_submission\\icassp2027_fedsam3_hetero\\figures\\training_dynamics.svg",
+        "sha256": "dc2427c2417a88726a42c16c1526200b3b042a955b53ebaf5f1203b5f372160a",
+        "kind": "bitmap-container",
+        "source": "C:\\Users\\73648\\Desktop\\FEDSAM~1\\FEDSAM~1.DOC"
+      },
+      "pdf": {
+        "path": "H:\\FedSAM3-Cream\\paper_submission\\icassp2027_fedsam3_hetero\\figures\\training_dynamics.pdf",
+        "sha256": "1c3961fc825983292adc83476bf4173b786b76dc49779e4b2c021b7798838338"
+      }
+    },
+    {
+      "stem": "qualitative_comparison",
+      "caption_role": "A/B/C qualitative segmentation comparison",
+      "source_document_media": "word/media/image4.png",
+      "png": {
+        "path": "H:\\FedSAM3-Cream\\paper_submission\\icassp2027_fedsam3_hetero\\figures\\qualitative_comparison.png",
+        "sha256": "82610dadf95232b9ffb0ab6887712ebb16492f8203b2daf7c94d7d24cbc9ecfb"
+      },
+      "svg": {
+        "path": "H:\\FedSAM3-Cream\\paper_submission\\icassp2027_fedsam3_hetero\\figures\\qualitative_comparison.svg",
+        "sha256": "05f93ac81a70578f6d2bae30986d24d5225d91789c70bd266508ee71ba2e52c0",
+        "kind": "bitmap-container",
+        "source": "C:\\Users\\73648\\Desktop\\FEDSAM~1\\FEDSAM~1.DOC"
+      },
+      "pdf": {
+        "path": "H:\\FedSAM3-Cream\\paper_submission\\icassp2027_fedsam3_hetero\\figures\\qualitative_comparison.pdf",
+        "sha256": "e573cdea1d08936ff1dcf9b0cd79f3abd2222d31b61e7cf96be4ab543b9d7c9e"
+      }
+    }
   ]
 }
