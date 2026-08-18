@@ -1,0 +1,75 @@
+{
+  "artifact": "fedsam3_pipeline_figure_refined",
+  "generated_at_utc": "2026-08-18T09:19:26.052257+00:00",
+  "source_commit": "25a879dc9326490c9183f828515e91bb56945bb7",
+  "runtime": {
+    "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "matplotlib": "3.9.2"
+  },
+  "reproducibility": {
+    "deterministic": true,
+    "random_seed": null,
+    "script": "scripts/generate_fedsam3_pipeline_figure_refined.py",
+    "script_sha256": "81ccb4c92b52fb5fdbdef2c7c9e3c11302bbfff5bd1aebb221ac350148f7c555",
+    "config": "configs/fedsam3_pipeline_figure_refined_config.json",
+    "config_sha256": "8dd1e0059030a0c55f939f4986fbafde259c3c9f0848e1222b7c60918ea59c03"
+  },
+  "contract": {
+    "core_conclusion": "FedSAM3-Cream lets each heterogeneous client optimize only its modality-compatible parameter groups, then performs group-wise aggregation without treating missing updates as eligible uploads.",
+    "archetype": "schematic-led composite",
+    "target": "ICASSP paper method figure",
+    "final_size_mm": [
+      183.0,
+      120.904
+    ],
+    "panel_map": {
+      "a": "Three private modality settings receive the same server round state and a detached public proxy, optimize only their local objectives, and emit optimizer-scoped parameter deltas.",
+      "b": "The server aggregates each parameter group over the compatible uploader set while retaining the unrestricted denominator rule as the controlled alternative.",
+      "c": "Routing policy and the local FedProx objective form a controlled two-by-two study."
+    },
+    "evidence_boundary": "The figure contains abstract document, MRI, module, and parameter-group icons only. It contains no patient imagery, prediction masks, performance values, or experimental outcomes.",
+    "reviewer_risk": "The figure must not imply that the detached proxy routes parameters, that clients share identical optimization scopes, that persistent buffers are uploaded, or that all parameter groups use the same eligible client set."
+  },
+  "source_trace": [
+    "src/integrated_model.py",
+    "src/client.py",
+    "src/server.py",
+    "src/parameter_groups.py",
+    "docs/FEDSAM3_EXPERIMENT_PROTOCOL.md",
+    "configs/fedsam3_experiment_manifest.json"
+  ],
+  "delivery": {
+    "primary": "Pure-vector SVG with editable text",
+    "secondary": [
+      "PDF",
+      "PNG"
+    ],
+    "dpi": 600,
+    "final_size_mm": [
+      183.0,
+      120.904
+    ],
+    "rendering_backend": "Python matplotlib",
+    "wps_office_profile": "Basic paths, lines, polygons, solid fills, and editable text; no gradients, filters, masks, or embedded raster images in SVG.",
+    "patient_or_prediction_imagery": false,
+    "performance_values": false
+  },
+  "files": [
+    {
+      "path": "fedsam3_pipeline_figure_refined.svg",
+      "bytes": 73824,
+      "sha256": "804ca66ed0a23f943fffb46afb4ad10fdb446880044683123197cfc0988e9443"
+    },
+    {
+      "path": "fedsam3_pipeline_figure_refined.pdf",
+      "bytes": 63993,
+      "sha256": "12268a58d02abf2ef7b6e23dc964459fcbd5c13c7981316c1ec7a7665c6a5521"
+    },
+    {
+      "path": "fedsam3_pipeline_figure_refined.png",
+      "bytes": 718951,
+      "sha256": "f11f0214a70a41a496c373a467b639042268c3b351e19ad80a782d8d995eda3d"
+    }
+  ]
+}
