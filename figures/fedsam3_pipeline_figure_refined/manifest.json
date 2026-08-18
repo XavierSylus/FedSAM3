@@ -1,7 +1,7 @@
 {
   "artifact": "fedsam3_pipeline_figure_refined",
-  "generated_at_utc": "2026-08-18T09:19:26.052257+00:00",
-  "source_commit": "25a879dc9326490c9183f828515e91bb56945bb7",
+  "generated_at_utc": "2026-08-18T09:24:42.060054+00:00",
+  "source_commit": "83b3bd1ed585b3da9696e48f08c5ce424ab4f4e2",
   "runtime": {
     "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
     "platform": "Windows-11-10.0.26200-SP0",
@@ -11,7 +11,7 @@
     "deterministic": true,
     "random_seed": null,
     "script": "scripts/generate_fedsam3_pipeline_figure_refined.py",
-    "script_sha256": "81ccb4c92b52fb5fdbdef2c7c9e3c11302bbfff5bd1aebb221ac350148f7c555",
+    "script_sha256": "27b9eefc431bef29adaee4932dcc32cc8c857f637bc3c88c83e166ebbb54cbc5",
     "config": "configs/fedsam3_pipeline_figure_refined_config.json",
     "config_sha256": "8dd1e0059030a0c55f939f4986fbafde259c3c9f0848e1222b7c60918ea59c03"
   },
