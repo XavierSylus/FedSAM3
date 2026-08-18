@@ -1,6 +1,45 @@
 # FedSAM3 2/3 客户端比例实验交接
 
-更新时间：2026-08-16（Asia/Shanghai）
+更新时间：2026-08-18（Asia/Shanghai）
+
+## 0. 最新完成任务：代码对齐 2×2 主实验图（Figure 2）
+
+### 已完成内容
+
+- 仅读取已完成归档中的 `final_metrics.csv`；未训练、未 smoke run、未重新推理或重算预测。
+- 已使用 3 个固定随机种子（3407、3408、3409）和完整 2×2 设计（U/R × FedAvg/FedProx）的 12 条最终记录绘图。每条记录均为第 60 轮、32 例测试集的 Dice、IoU、HD95（mm，3d_case），并共享同一测试数据 manifest。
+- 图中保留所有种子级配对值：细线连接同一种子下的 U 与 R；菱形和误差线为均值 ± sample SD（n = 3）。三个指标在两种聚合方法和三个种子中均呈 R 相对 U 的一致方向改善；图中不展示 p 值或显著性星号。
+- 已交付并保存生成脚本、配置、数据来源哈希与 manifest：
+
+```text
+data_processing/generate_fedsam3_2x2_main_experiment_figure.py
+configs/fedsam3_2x2_main_experiment_figure_config.json
+figures/fedsam3_2x2_main_experiment/fedsam3_2x2_main_experiment.png
+figures/fedsam3_2x2_main_experiment/fedsam3_2x2_main_experiment.svg
+figures/fedsam3_2x2_main_experiment/fedsam3_2x2_main_experiment.pdf
+figures/fedsam3_2x2_main_experiment/fedsam3_2x2_main_experiment_manifest.json
+```
+
+- 当前最终文字与编码：标题为 `Restricted routing improves the code-aligned 2×2 main experiment`；HD95 轴为 `HD95 ↓ (mm)`；灰色表示 unrestricted routing（U），蓝绿色表示 restricted routing（R）；圆、方、三角依次表示 seeds 3407、3408、3409。
+- 已在最终 PDF 页面核验标题、a/b/c 子图标签和水平纵轴标签没有重叠；PDF 最小文字为 6.2 pt。SVG 为纯矢量，无嵌入位图或 `foreignObject`，保留可编辑文字。
+
+### 当前卡点
+
+- 无数据、训练、代码或图件阻塞。
+- 仅有一份临时 PDF 渲染检查图待用户明确同意后删除：`C:\Users\73648\.codex\visualizations\2026\08\17\01a00fb0-184c-70d3-a635-4d877cf96a09\fedsam3_2x2_main_experiment_pdf_render.png`。
+
+### 下一步计划
+
+1. 若将 Figure 2 放入论文正文，必须先在正文中引用，再插入图与已保存的图注；未经用户要求，不改写论文其他部分。
+2. 用户确认后删除上述临时 PDF 渲染检查图；PNG、SVG、PDF、脚本、配置和 manifest 均为正式交付物，不得删除。
+3. 如后续新增种子或实验单元，重新从其归档的 `final_metrics.csv` 读取完整设计后再作图，不能手工补写图中数值。
+
+### 已踩过的坑
+
+1. 直接用 `tarfile.getmember()` 会建立整个 `.tar.gz` 成员索引，导致不必要地扫描大型 checkpoint 归档；绘图脚本改为顺序读取前部的目标 `final_metrics.csv` 后立即停止。
+2. 仅依赖 Matplotlib 默认/约束布局时，标题可与 a/b/c 子图标签在最终 PDF 页面发生重叠；现在由配置定义独立标题安全区和子图区域，必须以渲染后的 PDF 复核。
+3. 纵轴标签默认旋转不符合本图要求；当前三个纵轴均使用水平左置排版，并在最终 PDF 页面确认未侵入相邻面板。
+4. 静态图件检查不会推断配置中的 600 dpi、7.2 英寸宽度，也会因未交付 TIFF 给出警告；本图的正式交付契约为 PNG、SVG、PDF，相关豁免已记录在 manifest，不能将警告误判为数据或渲染失败。
 
 ## 1. 当前任务
 
