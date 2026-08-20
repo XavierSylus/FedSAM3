@@ -1,0 +1,107 @@
+{
+  "aggregation_code_locations": [
+    {
+      "path": "src/server.py",
+      "role": "actual uploaders, U/R eligibility, zero updates, weights, and empty-set branch",
+      "symbol": "CreamAggregator.aggregate_weights"
+    },
+    {
+      "path": "src/parameter_groups.py",
+      "role": "restricted parameter-group modality whitelist",
+      "symbol": "allowed_modalities"
+    },
+    {
+      "path": "src/federated_trainer.py",
+      "role": "real server invocation and aggregation-audit persistence",
+      "symbol": "FederatedTrainer._train_single_round"
+    }
+  ],
+  "cells": [
+    "U-FedAvg",
+    "R-FedAvg"
+  ],
+  "config_path": "H:\\FedSAM3-Cream\\configs\\aggregation_audit_seed3407.json",
+  "config_sha256": "24bf0851f984ae4b699e5e6b41bd7397263f53c72d75c266db95fde4ec142f00",
+  "csv_row_count": 173520,
+  "expected_training_git_commit": "2d5c42675ea7722f42c51fea6733bda16832f638",
+  "formula_validation": {
+    "counts": {
+      "eq4_missing_upload_zero_update_parameters": 28920,
+      "eq5_unrestricted_parameters": 28920,
+      "eq6_restricted_eligibility_parameters": 28920,
+      "eq7_empty_preserve_global_parameters": 11640,
+      "eq7_restricted_nonempty_parameters": 17280
+    },
+    "equations": [
+      "Eq. (4)",
+      "Eq. (5)",
+      "Eq. (6)",
+      "Eq. (7)"
+    ],
+    "status": "PASS",
+    "zero_update_semantics": {
+      "missing_upload": "eligible denominator client absent from actual uploaders",
+      "uploaded_numerical_zero": "actual uploader recorded with an all-zero delta"
+    }
+  },
+  "generated_at_utc": "2026-08-20T11:51:33.636035+00:00",
+  "generation_environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]"
+  },
+  "generator": "data_processing/export_aggregation_audit.py",
+  "generator_source_sha256": "772dd6b184244617bdf8f1157b9a74120e2c013c88881c300b23c58677b9eb51",
+  "generator_workspace_base_git_commit": "fbca80b06a96a42100de1e02ba1cf7ff5beb0015",
+  "outputs": {
+    "csv": {
+      "path": "H:\\FedSAM3-Cream\\deliverables\\fedsam3_aggregation_audit\\seed3407\\aggregation_audit.csv",
+      "sha256": "8e54412bceb2f308915f2199fee3c3100ffac2f892a4209962e22782279c1bc3",
+      "size_bytes": 43490268
+    },
+    "jsonl": {
+      "path": "H:\\FedSAM3-Cream\\deliverables\\fedsam3_aggregation_audit\\seed3407\\aggregation_audit.jsonl",
+      "sha256": "6cdd915eb73ccb3a2526036b1844b52342b3545dbd80fc3073817aa8b088c9a5",
+      "size_bytes": 54081444
+    }
+  },
+  "parameter_record_count": 57840,
+  "schema_version": 1,
+  "seed": 3407,
+  "source_type": "completed formally verified training archives",
+  "sources": [
+    {
+      "archive_mtime_utc": "2026-08-09T09:40:14+00:00",
+      "archive_path": "H:\\新增实验\\fedsam3_seed3407_u_fedavg_full.tar.gz",
+      "archive_size_bytes": 10058994504,
+      "cell": "U-FedAvg",
+      "formal_verification_member": "experiments/logs/fedsam3_2x2/u_fedavg/formal_verification/formal_verification.json",
+      "formal_verification_sha256": "d4138d471876fe12abed0277f23e4f2fa8c6234598ce192b49ab4e10be226e43",
+      "formal_verification_size_bytes": 7766,
+      "formal_verification_status": "PASS",
+      "parameter_record_count": 28920,
+      "round_count": 60,
+      "training_git_commit": "2d5c42675ea7722f42c51fea6733bda16832f638",
+      "training_history_member": "experiments/logs/fedsam3_2x2/u_fedavg/checkpoints/training_history.json",
+      "training_history_sha256": "1bf905cf95febcc4748f13d0500cdbd7daea5ad94201daf164e0a43492cb9c28",
+      "training_history_size_bytes": 40100259
+    },
+    {
+      "archive_mtime_utc": "2026-08-09T09:39:52+00:00",
+      "archive_path": "H:\\新增实验\\fedsam3_seed3407_r_fedavg_full.tar.gz",
+      "archive_size_bytes": 10057600743,
+      "cell": "R-FedAvg",
+      "formal_verification_member": "experiments/logs/fedsam3_2x2/r_fedavg/formal_verification/formal_verification.json",
+      "formal_verification_sha256": "945355621c81f25398d26d2502e4977b5f9e509ca59ffcacb322cdf8cc7cca41",
+      "formal_verification_size_bytes": 7771,
+      "formal_verification_status": "PASS",
+      "parameter_record_count": 28920,
+      "round_count": 60,
+      "training_git_commit": "2d5c42675ea7722f42c51fea6733bda16832f638",
+      "training_history_member": "experiments/logs/fedsam3_2x2/r_fedavg/checkpoints/training_history.json",
+      "training_history_sha256": "a43219b12b34fd3998b245f50d27765d628c17e69634aec3f5c1e9bbdf7106e3",
+      "training_history_size_bytes": 28670319
+    }
+  ],
+  "status": "complete",
+  "training_or_inference_performed": false
+}
