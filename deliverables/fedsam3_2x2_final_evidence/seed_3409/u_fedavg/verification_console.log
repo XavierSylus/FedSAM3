@@ -1,0 +1,401 @@
+
+libgomp: Invalid value for environment variable OMP_NUM_THREADS
+/root/miniconda3/lib/python3.10/site-packages/torch/nn/modules/linear.py:117: UserWarning: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility (Triggered internally at ../aten/src/ATen/Context.cpp:185.)
+  return F.linear(input, self.weight, self.bias)
+
+libgomp: Invalid value for environment variable OMP_NUM_THREADS
+/root/miniconda3/lib/python3.10/site-packages/torch/nn/functional.py:5525: UserWarning: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility (Triggered internally at ../aten/src/ATen/Context.cpp:185.)
+  attn_output_weights = torch.bmm(q_scaled, k.transpose(-2, -1))
+/root/miniconda3/lib/python3.10/site-packages/torch/nn/functional.py:5530: UserWarning: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility (Triggered internally at ../aten/src/ATen/Context.cpp:185.)
+  attn_output = torch.bmm(attn_output_weights, v)
+/root/miniconda3/lib/python3.10/site-packages/torch/nn/functional.py:5523: UserWarning: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility (Triggered internally at ../aten/src/ATen/Context.cpp:185.)
+  attn_output_weights = torch.baddbmm(attn_mask, q_scaled, k.transpose(-2, -1))
+/root/miniconda3/lib/python3.10/site-packages/torch/nn/modules/linear.py:117: UserWarning: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility (Triggered internally at ../aten/src/ATen/Context.cpp:185.)
+  return F.linear(input, self.weight, self.bias)
+/root/autodl-tmp/FedSAM3-Cream/core_projects/sam3-main/sam3/model/model_misc.py:84: UserWarning: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility (Triggered internally at ../aten/src/ATen/Context.cpp:185.)
+  scores = torch.matmul(proj_hs, proj_pooled_prompt.unsqueeze(-1))
+/root/miniconda3/lib/python3.10/site-packages/torch/functional.py:386: UserWarning: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility (Triggered internally at ../aten/src/ATen/Context.cpp:185.)
+  return _VF.einsum(equation, operands)  # type: ignore[attr-defined]
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_076: selected slice is all-zero mask
+  warnings.warn(
+/root/miniconda3/lib/python3.10/site-packages/torch/nn/modules/linear.py:117: UserWarning: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility (Triggered internally at ../aten/src/ATen/Context.cpp:185.)
+  return F.linear(input, self.weight, self.bias)
+/root/miniconda3/lib/python3.10/site-packages/torch/nn/functional.py:5525: UserWarning: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility (Triggered internally at ../aten/src/ATen/Context.cpp:185.)
+  attn_output_weights = torch.bmm(q_scaled, k.transpose(-2, -1))
+/root/miniconda3/lib/python3.10/site-packages/torch/nn/functional.py:5530: UserWarning: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility (Triggered internally at ../aten/src/ATen/Context.cpp:185.)
+  attn_output = torch.bmm(attn_output_weights, v)
+/root/miniconda3/lib/python3.10/site-packages/torch/nn/functional.py:5523: UserWarning: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility (Triggered internally at ../aten/src/ATen/Context.cpp:185.)
+  attn_output_weights = torch.baddbmm(attn_mask, q_scaled, k.transpose(-2, -1))
+/root/autodl-tmp/FedSAM3-Cream/core_projects/sam3-main/sam3/model/model_misc.py:84: UserWarning: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility (Triggered internally at ../aten/src/ATen/Context.cpp:185.)
+  scores = torch.matmul(proj_hs, proj_pooled_prompt.unsqueeze(-1))
+/root/miniconda3/lib/python3.10/site-packages/torch/functional.py:386: UserWarning: Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility (Triggered internally at ../aten/src/ATen/Context.cpp:185.)
+  return _VF.einsum(equation, operands)  # type: ignore[attr-defined]
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_079: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_116: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_120: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_178: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_193: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_207: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_226: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_253: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_297: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_339: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_341: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_086: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_087: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_088: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_091: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_097: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_098: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_107: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_115: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_117: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_119: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_130: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_134: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_136: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_137: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_144: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_149: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_151: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_160: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_164: selected slice is all-zero mask
+  warnings.warn(
+/root/autodl-tmp/FedSAM3-Cream/data/heterogeneous_dataset_loader.py:312: UserWarning: [Dataset Warning] BraTS20_Training_176: selected slice is all-zero mask
+  warnings.warn(
+[OK] YAML配置已加载: /root/autodl-tmp/FedSAM3-Cream/configs/fedsam3_2x2_seed3409_u_fedavg.yaml
+
+[1/4] 初始化全局模型...
+[Seed] Using random seed: 3409
+  [OK] 全局模型已初始化
+  [RoPE] 正在为 img_size=256 重置 RoPE 频率缓存...
+  [OK] RoPE 频率已重置（方法 1: reset_rope_frequencies, 0 blocks）
+[2/4] 初始化服务器...
+  [OK] 服务器已初始化
+[3/5] 设置客户端配置（串行训练模式）...
+======================================================================
+[异构联邦学习] 设置串行客户端
+======================================================================
+数据根目录: /autodl-fs/data/FedSAM3-Cream/datasets/federated_split
+批次大小: 1
+图像尺寸: 256
+最大样本数: 不限制
+======================================================================
+
+[client_1] Creating data loaders (text_only)...
+  [HeterogeneousDataset] Private - text_only - loaded 86 text samples
+  [OK] Private data: 86 samples
+  [WARN] Failed to load public data, skipping
+    Reason: Data directory does not exist: /autodl-fs/data/FedSAM3-Cream/datasets/federated_split/train/client_1/public
+
+[client_2] Creating data loaders (image_only)...
+  [HeterogeneousDataset] Private - image_only - loaded 86 cases
+  [OK] Private data: 86 samples
+  [HeterogeneousDataset] Public - image_only - loaded 108 cases
+  [OK] Public data: 108 samples
+
+[client_3] Creating data loaders (multimodal)...
+  [HeterogeneousDataset] Private - multimodal - loaded 86 cases
+  [OK] Private data: 86 samples
+  [HeterogeneousDataset] Public - multimodal - loaded 107 cases
+  [OK] Public data: 107 samples
+
+[client_1] 配置成功
+  - 模态类型: text_only
+  - Private数据: 86 样本
+  - Public数据: 无
+
+[client_2] 配置成功
+  - 模态类型: image_only
+  - Private数据: 86 样本
+  - Public数据: 108 样本
+
+[client_3] 配置成功
+  - 模态类型: multimodal
+  - Private数据: 86 样本
+  - Public数据: 107 样本
+
+======================================================================
+[完成] 成功配置 3 个异构客户端
+======================================================================
+
+配置摘要:
+  client_1: text_only
+  client_2: image_only
+  client_3: multimodal
+
+[Config-Driven Filter] 保留客户端: ['client_1', 'client_2', 'client_3']
+    - 3 个客户端配置已创建
+      * client_1: text_only, private_case_count=86
+      * client_2: image_only, private_case_count=86
+      * client_3: multimodal, private_case_count=86
+[4/5] 初始化客户端训练器（无状态）...
+[5/5] 初始化客户端状态缓存（CPU）...
+    - 客户端状态缓存已初始化 (3 个客户端)
+    - 每个客户端缓存大小: ~164.2 MB (仅可训练参数)
+
+准备验证集数据加载器...
+
+[client_2] Creating data loaders (image_only)...
+  [HeterogeneousDataset] Private - image_only - loaded 12 cases / 1860 validation slices
+  [OK] Private data: 1860 samples
+
+[client_3] Creating data loaders (multimodal)...
+  [HeterogeneousDataset] Private - multimodal - loaded 20 cases / 3100 validation slices
+  [OK] Private data: 3100 samples
+  [OK] 验证集准备完成，共 4960 个样本
+  [Val Diag] WT logits: max=3.224 min=-30.985 threshold=0.500 fg_ratio=0.0462
+  [Val Diag] TC logits: max=-2.510 min=-15.878 threshold=0.500 fg_ratio=0.0000
+  [Val Diag] ET logits: max=-2.588 min=-14.763 threshold=0.500 fg_ratio=0.0000
+  [Val Stat] pred_fg_voxels=10407019 gt_fg_voxels=5651423 precision=0.4930 recall=0.9078
+  [Val WT] Dice=0.3418 IoU=0.3015 both_empty=78 empty_fp=2793 empty_fn=3 HD95=76.94mm cases=32
+  [Val TC] Dice=0.5095 IoU=0.4793 both_empty=1536 empty_fp=2003 empty_fn=3 HD95=61.14mm cases=32
+  [Val ET] Dice=0.4737 IoU=0.4368 both_empty=1648 empty_fp=1958 empty_fn=5 HD95=65.84mm cases=32
+{
+  "status": "PASS",
+  "verified_at": "2026-08-11T08:23:58.811390+00:00",
+  "config_path": "/root/autodl-tmp/FedSAM3-Cream/configs/fedsam3_2x2_seed3409_u_fedavg.yaml",
+  "log_dir": "/root/autodl-tmp/FedSAM3-Cream/experiments/logs/fedsam3_2x2_seed3409/u_fedavg",
+  "training_git_commit": "722c2fe0253545d2c0e1381df44e627957e43a97",
+  "verification_git_commit": "722c2fe0253545d2c0e1381df44e627957e43a97",
+  "config_file_sha256": "4c0cb02152c5b104c4f8d16104439ff6d6e47cc126faebc9897295b482665c1e",
+  "data_manifest_sha256": "86cd3884155178664e81528d244cdddf3068ecfd09a8094b23e08a8ffd410544",
+  "sam3_checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+  "configuration": {
+    "experiment_name": "FedSAM3_2x2_Seed3409_U_FedAvg",
+    "seed": 3409,
+    "rounds": 60,
+    "routing_mode": "unrestricted",
+    "unoptimized_update_policy": "include_zero",
+    "baseline_method": "none",
+    "fedprox_mu": 0.0
+  },
+  "evaluation_contract": {
+    "checkpoint": "final_model.pth",
+    "round": 60,
+    "hd95_unit": "mm",
+    "hd95_dimension": "3d_case",
+    "hd95_aggregation": "macro_case_then_region",
+    "hd95_empty_policy": "physical_volume_diagonal_mm"
+  },
+  "export_audit": {
+    "completed_rounds": 60,
+    "validation_records": 60,
+    "effectiveness_records": 60,
+    "round_metrics_csv_rows": 60,
+    "jsonl_records": 60,
+    "csv_rows": 1680
+  },
+  "checkpoint_audit": {
+    "final_model_sha256": "c808db89f399ecfcdc2070158d2823b2eca8d66cabe62953852d5c741a869490",
+    "model_state_key_count": 1704,
+    "latest_checkpoint": {
+      "round": 60,
+      "trainable_parameter_count": 482,
+      "persistent_buffer_count": 3,
+      "sha256": "eb509870b7e55d93f66bda0f9a88a93001b5c8c29a8b7eae7750473b4330bfbb"
+    },
+    "round_60_checkpoint": {
+      "round": 60,
+      "trainable_parameter_count": 482,
+      "persistent_buffer_count": 3,
+      "sha256": "a68d961893745292f5574003520801080f565eea31086f4d2398fde100442132"
+    }
+  },
+  "historical_final_metrics": {
+    "WT_dice": 0.34178454124116975,
+    "WT_iou": 0.30150731466762903,
+    "WT_num_samples": 4960,
+    "WT_both_empty_count": 78,
+    "WT_both_empty_rate": 0.015725806451612902,
+    "WT_empty_fp_count": 2793,
+    "WT_empty_fp_rate": 0.5631048387096774,
+    "WT_empty_fn_count": 3,
+    "WT_empty_fn_rate": 0.0006048387096774194,
+    "WT_both_nonempty_count": 2086,
+    "WT_both_nonempty_rate": 0.4205645161290323,
+    "WT_pred_fg_voxels": 6217955,
+    "WT_gt_fg_voxels": 3390637,
+    "TC_dice": 0.5094907714424471,
+    "TC_iou": 0.4792664664618848,
+    "TC_num_samples": 4960,
+    "TC_both_empty_count": 1536,
+    "TC_both_empty_rate": 0.3096774193548387,
+    "TC_empty_fp_count": 2003,
+    "TC_empty_fp_rate": 0.4038306451612903,
+    "TC_empty_fn_count": 3,
+    "TC_empty_fn_rate": 0.0006048387096774194,
+    "TC_both_nonempty_count": 1418,
+    "TC_both_nonempty_rate": 0.28588709677419355,
+    "TC_pred_fg_voxels": 2146377,
+    "TC_gt_fg_voxels": 1418514,
+    "ET_dice": 0.4737464084043889,
+    "ET_iou": 0.4368243022022187,
+    "ET_num_samples": 4960,
+    "ET_both_empty_count": 1648,
+    "ET_both_empty_rate": 0.33225806451612905,
+    "ET_empty_fp_count": 1958,
+    "ET_empty_fp_rate": 0.39475806451612905,
+    "ET_empty_fn_count": 5,
+    "ET_empty_fn_rate": 0.0010080645161290322,
+    "ET_both_nonempty_count": 1349,
+    "ET_both_nonempty_rate": 0.2719758064516129,
+    "ET_pred_fg_voxels": 2042687,
+    "ET_gt_fg_voxels": 842272,
+    "dice": 0.44167390702933523,
+    "iou": 0.4058660277772442,
+    "precision": 0.4929579738443833,
+    "recall": 0.9077754399201758,
+    "pred_fg_voxels": 10407019,
+    "gt_fg_voxels": 5651423,
+    "WT_hd95": 76.94066406440612,
+    "WT_case_count": 32,
+    "WT_both_empty_case_count": 0,
+    "WT_both_empty_case_rate": 0.0,
+    "WT_empty_fp_case_count": 0,
+    "WT_empty_fp_case_rate": 0.0,
+    "WT_empty_fn_case_count": 0,
+    "WT_empty_fn_case_rate": 0.0,
+    "WT_both_nonempty_case_count": 32,
+    "WT_both_nonempty_case_rate": 1.0,
+    "TC_hd95": 61.139062646813855,
+    "TC_case_count": 32,
+    "TC_both_empty_case_count": 0,
+    "TC_both_empty_case_rate": 0.0,
+    "TC_empty_fp_case_count": 0,
+    "TC_empty_fp_case_rate": 0.0,
+    "TC_empty_fn_case_count": 0,
+    "TC_empty_fn_case_rate": 0.0,
+    "TC_both_nonempty_case_count": 32,
+    "TC_both_nonempty_case_rate": 1.0,
+    "ET_hd95": 65.83954210554147,
+    "ET_case_count": 32,
+    "ET_both_empty_case_count": 0,
+    "ET_both_empty_case_rate": 0.0,
+    "ET_empty_fp_case_count": 1,
+    "ET_empty_fp_case_rate": 0.03125,
+    "ET_empty_fn_case_count": 0,
+    "ET_empty_fn_case_rate": 0.0,
+    "ET_both_nonempty_case_count": 31,
+    "ET_both_nonempty_case_rate": 0.96875,
+    "hd95": 67.97308960558713,
+    "hd95_unit": "mm",
+    "hd95_dimension": "3d_case",
+    "hd95_aggregation": "macro_case_then_region",
+    "hd95_empty_policy": "physical_volume_diagonal_mm",
+    "num_cases": 32
+  },
+  "reevaluated_final_metrics": {
+    "WT_dice": 0.34178454124116975,
+    "WT_iou": 0.30150731466762903,
+    "WT_num_samples": 4960,
+    "WT_both_empty_count": 78,
+    "WT_both_empty_rate": 0.015725806451612902,
+    "WT_empty_fp_count": 2793,
+    "WT_empty_fp_rate": 0.5631048387096774,
+    "WT_empty_fn_count": 3,
+    "WT_empty_fn_rate": 0.0006048387096774194,
+    "WT_both_nonempty_count": 2086,
+    "WT_both_nonempty_rate": 0.4205645161290323,
+    "WT_pred_fg_voxels": 6217955,
+    "WT_gt_fg_voxels": 3390637,
+    "TC_dice": 0.5094907714424471,
+    "TC_iou": 0.4792664664618848,
+    "TC_num_samples": 4960,
+    "TC_both_empty_count": 1536,
+    "TC_both_empty_rate": 0.3096774193548387,
+    "TC_empty_fp_count": 2003,
+    "TC_empty_fp_rate": 0.4038306451612903,
+    "TC_empty_fn_count": 3,
+    "TC_empty_fn_rate": 0.0006048387096774194,
+    "TC_both_nonempty_count": 1418,
+    "TC_both_nonempty_rate": 0.28588709677419355,
+    "TC_pred_fg_voxels": 2146377,
+    "TC_gt_fg_voxels": 1418514,
+    "ET_dice": 0.4737464084043889,
+    "ET_iou": 0.4368243022022187,
+    "ET_num_samples": 4960,
+    "ET_both_empty_count": 1648,
+    "ET_both_empty_rate": 0.33225806451612905,
+    "ET_empty_fp_count": 1958,
+    "ET_empty_fp_rate": 0.39475806451612905,
+    "ET_empty_fn_count": 5,
+    "ET_empty_fn_rate": 0.0010080645161290322,
+    "ET_both_nonempty_count": 1349,
+    "ET_both_nonempty_rate": 0.2719758064516129,
+    "ET_pred_fg_voxels": 2042687,
+    "ET_gt_fg_voxels": 842272,
+    "dice": 0.44167390702933523,
+    "iou": 0.4058660277772442,
+    "precision": 0.4929579738443833,
+    "recall": 0.9077754399201758,
+    "pred_fg_voxels": 10407019,
+    "gt_fg_voxels": 5651423,
+    "WT_hd95": 76.94066406440612,
+    "WT_case_count": 32,
+    "WT_both_empty_case_count": 0,
+    "WT_both_empty_case_rate": 0.0,
+    "WT_empty_fp_case_count": 0,
+    "WT_empty_fp_case_rate": 0.0,
+    "WT_empty_fn_case_count": 0,
+    "WT_empty_fn_case_rate": 0.0,
+    "WT_both_nonempty_case_count": 32,
+    "WT_both_nonempty_case_rate": 1.0,
+    "TC_hd95": 61.139062646813855,
+    "TC_case_count": 32,
+    "TC_both_empty_case_count": 0,
+    "TC_both_empty_case_rate": 0.0,
+    "TC_empty_fp_case_count": 0,
+    "TC_empty_fp_case_rate": 0.0,
+    "TC_empty_fn_case_count": 0,
+    "TC_empty_fn_case_rate": 0.0,
+    "TC_both_nonempty_case_count": 32,
+    "TC_both_nonempty_case_rate": 1.0,
+    "ET_hd95": 65.83954210554147,
+    "ET_case_count": 32,
+    "ET_both_empty_case_count": 0,
+    "ET_both_empty_case_rate": 0.0,
+    "ET_empty_fp_case_count": 1,
+    "ET_empty_fp_case_rate": 0.03125,
+    "ET_empty_fn_case_count": 0,
+    "ET_empty_fn_case_rate": 0.0,
+    "ET_both_nonempty_case_count": 31,
+    "ET_both_nonempty_case_rate": 0.96875,
+    "hd95": 67.97308960558713,
+    "hd95_unit": "mm",
+    "hd95_dimension": "3d_case",
+    "hd95_aggregation": "macro_case_then_region",
+    "hd95_empty_policy": "physical_volume_diagonal_mm",
+    "num_cases": 32
+  },
+  "metrics_match": true
+}

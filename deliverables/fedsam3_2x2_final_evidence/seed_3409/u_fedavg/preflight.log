@@ -1,0 +1,38 @@
+
+libgomp: Invalid value for environment variable OMP_NUM_THREADS
+
+libgomp: Invalid value for environment variable OMP_NUM_THREADS
+{
+  "status": "ready",
+  "config": "configs/fedsam3_2x2_seed3409_u_fedavg.yaml",
+  "git_commit": "722c2fe0253545d2c0e1381df44e627957e43a97",
+  "seed": 3409,
+  "reproducibility": {
+    "mode": "best_effort_cuda",
+    "deterministic_algorithms": true,
+    "deterministic_warn_only": true,
+    "bitwise_reproducible": false,
+    "known_nondeterministic_operation": "grid_sampler_2d_backward_cuda"
+  },
+  "proxy_client_id": "client_3",
+  "enabled_clients": [
+    {
+      "client_id": "client_1",
+      "modality": "text_only"
+    },
+    {
+      "client_id": "client_2",
+      "modality": "image_only"
+    },
+    {
+      "client_id": "client_3",
+      "modality": "multimodal"
+    }
+  ],
+  "torch": "2.4.0+cu121",
+  "cuda": "12.1",
+  "gpu_count": 1,
+  "gpu_names": [
+    "NVIDIA GeForce RTX 4090"
+  ]
+}

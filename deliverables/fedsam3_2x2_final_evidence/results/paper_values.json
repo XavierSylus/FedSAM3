@@ -1,0 +1,98 @@
+[
+  {
+    "cell": "U-FedAvg",
+    "metric": "dice",
+    "n_seeds": 3,
+    "mean": 0.5440378232056896,
+    "sample_sd": 0.110812929578536,
+    "paper_value": "0.544 ± 0.111"
+  },
+  {
+    "cell": "U-FedAvg",
+    "metric": "iou",
+    "n_seeds": 3,
+    "mean": 0.5081351288466028,
+    "sample_sd": 0.11084408197244476,
+    "paper_value": "0.508 ± 0.111"
+  },
+  {
+    "cell": "U-FedAvg",
+    "metric": "hd95_mm",
+    "n_seeds": 3,
+    "mean": 55.7341803515481,
+    "sample_sd": 11.882967826421094,
+    "paper_value": "55.7 ± 11.9"
+  },
+  {
+    "cell": "U-FedProx",
+    "metric": "dice",
+    "n_seeds": 3,
+    "mean": 0.5405130290437337,
+    "sample_sd": 0.11627709591267728,
+    "paper_value": "0.541 ± 0.116"
+  },
+  {
+    "cell": "U-FedProx",
+    "metric": "iou",
+    "n_seeds": 3,
+    "mean": 0.5045055695379546,
+    "sample_sd": 0.1162952994407688,
+    "paper_value": "0.505 ± 0.116"
+  },
+  {
+    "cell": "U-FedProx",
+    "metric": "hd95_mm",
+    "n_seeds": 3,
+    "mean": 55.94449726101883,
+    "sample_sd": 12.726595374244239,
+    "paper_value": "55.9 ± 12.7"
+  },
+  {
+    "cell": "R-FedAvg",
+    "metric": "dice",
+    "n_seeds": 3,
+    "mean": 0.6411394545462525,
+    "sample_sd": 0.12791376853670752,
+    "paper_value": "0.641 ± 0.128"
+  },
+  {
+    "cell": "R-FedAvg",
+    "metric": "iou",
+    "n_seeds": 3,
+    "mean": 0.6059388397229643,
+    "sample_sd": 0.12852991787384918,
+    "paper_value": "0.606 ± 0.129"
+  },
+  {
+    "cell": "R-FedAvg",
+    "metric": "hd95_mm",
+    "n_seeds": 3,
+    "mean": 43.86714625585546,
+    "sample_sd": 15.417178258821297,
+    "paper_value": "43.9 ± 15.4"
+  },
+  {
+    "cell": "R-FedProx",
+    "metric": "dice",
+    "n_seeds": 3,
+    "mean": 0.652322114255781,
+    "sample_sd": 0.11725148161187725,
+    "paper_value": "0.652 ± 0.117"
+  },
+  {
+    "cell": "R-FedProx",
+    "metric": "iou",
+    "n_seeds": 3,
+    "mean": 0.617157470194087,
+    "sample_sd": 0.11776142778788672,
+    "paper_value": "0.617 ± 0.118"
+  },
+  {
+    "cell": "R-FedProx",
+    "metric": "hd95_mm",
+    "n_seeds": 3,
+    "mean": 43.4650856649943,
+    "sample_sd": 15.274043462355467,
+    "paper_value": "43.5 ± 15.3"
+  }
+]

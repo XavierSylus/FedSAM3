@@ -1,0 +1,34 @@
+{
+  "status": "ready",
+  "config": "configs/fedsam3_2x2_seed3408_r_fedavg.yaml",
+  "git_commit": "5a7ad062b08c3d7e338549cdc8dbd26447b5b5b9",
+  "seed": 3408,
+  "reproducibility": {
+    "mode": "best_effort_cuda",
+    "deterministic_algorithms": true,
+    "deterministic_warn_only": true,
+    "bitwise_reproducible": false,
+    "known_nondeterministic_operation": "grid_sampler_2d_backward_cuda"
+  },
+  "proxy_client_id": "client_3",
+  "enabled_clients": [
+    {
+      "client_id": "client_1",
+      "modality": "text_only"
+    },
+    {
+      "client_id": "client_2",
+      "modality": "image_only"
+    },
+    {
+      "client_id": "client_3",
+      "modality": "multimodal"
+    }
+  ],
+  "torch": "2.4.0+cu121",
+  "cuda": "12.1",
+  "gpu_count": 1,
+  "gpu_names": [
+    "NVIDIA GeForce RTX 4090"
+  ]
+}
