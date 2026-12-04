@@ -2,8 +2,6 @@
 
 **Disentangling Actual-Uploader Normalization and Modality Admission in Role-Heterogeneous Federated Brain Tumor Segmentation**
 
-Research code associated with ICASSP 2027 submission **3272**.
-
 This study examines how two server aggregation decisions affect a role-heterogeneous federated segmentation system: which clients enter a parameter's normalization denominator, and which uploaded parameters are admitted according to client modality. The paper compares three operators, **U**, **N**, and **R**, on BraTS 2020 with TextBraTS annotations.
 
 The contribution is a controlled U/N/R comparison and an audit of executed aggregation behavior. Actual-uploader averaging itself is not presented as a new averaging algorithm.
@@ -269,14 +267,6 @@ Shared parameter groups are `TEXT_ADAPTER`, `TEXT_PARAMS`, `VISION_ADAPTER`, `IM
 - The R/N fusion comparison concerns zero-valued excluded updates.
 - Retrospective segmentation metrics do not demonstrate clinical benefit or deployment readiness.
 - Full reproduction additionally requires the missing N training release and correspondence between historical training revisions, dependencies, data manifests, and evaluators.
-
-## Citation and third-party components
-
-When referring to this study, use:
-
-> Qiwei Xiao, Huan Liu, Shuang Zhang, Hongbo Ji, and Yuhan Shen.  
-> *Disentangling Actual-Uploader Normalization and Modality Admission in Role-Heterogeneous Federated Brain Tumor Segmentation.*  
-> ICASSP 2027 submission, Paper 3272.
 
 This identifies a submission and does not imply acceptance or publication. SAM3 source and weights, BraTS, TextBraTS, and other dependencies remain subject to their respective licenses and access terms. This README does not grant rights to redistribute those components.
 
